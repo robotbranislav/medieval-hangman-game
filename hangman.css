@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=MedievalSharp&family=UnifrakturMaguntia&display=swap');
+
+body {
+    background-color: #1a1a1a;
+    background-image: url('https://www.transparenttextures.com/patterns/dark-stone.png');
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'MedievalSharp', cursive;
+    color: #3e2723;
+}
+
+.scroll-container {
+    background: #f4e4bc;
+    background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+    padding: 50px;
+    border: 15px solid #5d4037;
+    border-radius: 5px;
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.7), inset 0 0 100px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+    position: relative;
+}
+
+.gothic-title {
+    font-family: 'UnifrakturMaguntia', serif;
+    font-size: 3.5rem;
+    margin-top: 0;
+    color: #5a0000;
+    text-shadow: 2px 2px 0px #d4af37;
+}
+
+.medieval-text {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.iron-input {
+    background: #2b2b2b;
+    color: #ffd700;
+    border: 3px solid #5d4037;
+    padding: 10px;
+    font-family: 'MedievalSharp', cursive;
+    font-size: 1.2rem;
+    outline: none;
+}
+
+.royal-btn {
+    background: linear-gradient(#8b0000, #4a0000);
+    color: #ffd700;
+    border: 2px solid #ffd700;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-family: 'MedievalSharp', cursive;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.royal-btn:hover {
+    background: #a00000;
+    box-shadow: 0 0 15px #ffd700;
+}
+
+.stone-btn {
+    background: #7f8c8d;
+    color: white;
+    border: 2px solid #2c3e50;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-family: 'MedievalSharp', cursive;
+}
+
+.gallows-area {
+    position: relative;
+    width: 200px;
+    height: 250px;
+    margin: 20px auto;
+}
+
+.gallows-post,
+.gallows-top,
+.gallows-base {
+    background: #3e2723;
+    position: absolute;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.gallows-post {
+    width: 10px;
+    height: 250px;
+    left: 20px;
+}
+
+.gallows-top {
+    width: 120px;
+    height: 10px;
+    left: 20px;
+    top: 0;
+}
+
+.gallows-base {
+    width: 150px;
+    height: 10px;
+    bottom: 0;
+    left: -20px;
+}
+
+.gallows-rope {
+    width: 4px;
+    height: 40px;
+    background: #d2b48c;
+    position: absolute;
+    left: 130px;
+    top: 0;
+}
+
+.body-part {
+    display: none;
+    background: #2c3e50;
+    position: absolute;
+}
+
+#head {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    left: 110px;
+    top: 40px;
+    border: 4px solid #2c3e50;
+    background: none;
+}
+
+#torso {
+    width: 6px;
+    height: 80px;
+    left: 130px;
+    top: 83px;
+}
+
+#left-arm {
+    width: 50px;
+    height: 6px;
+    left: 81px;
+    top: 110px;
+    transform: rotate(-30deg);
+}
+
+#right-arm {
+    width: 50px;
+    height: 6px;
+    left: 134px;
+    top: 110px;
+    transform: rotate(30deg);
+}
+
+#left-leg {
+    width: 50px;
+    height: 6px;
+    left: 86px;
+    top: 185px;
+    transform: rotate(-45deg);
+}
+
+#right-leg {
+    width: 50px;
+    height: 6px;
+    left: 129px;
+    top: 185px;
+    transform: rotate(45deg);
+}
+
+.runes {
+    font-size: 2.5rem;
+    letter-spacing: 10px;
+    margin: 20px 0;
+    color: #4a0000;
+}

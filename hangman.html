@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hnagman</title>
+    <link rel="stylesheet" href="hangman.css">
+</head>
+
+<body>
+
+    <div class="scroll-container">
+        <h1 class="gothic-title">The Executioner's Riddle</h1>
+
+        <div id="setup-section" class="ui-box">
+            <p class="medieval-text">Seal a secret word within the scrolls:</p>
+            <input type="password" id="secret-word-input" class="iron-input" placeholder="Type here...">
+            <button id="start-button" class="royal-btn">Begin Quest</button>
+        </div>
+
+        <div id="game-area" style="display: none;">
+            <div class="game-flex">
+                <div id="hangman-drawing" class="gallows-area">
+                    <div class="gallows-post"></div>
+                    <div class="gallows-top"></div>
+                    <div class="gallows-rope"></div>
+                    <div class="gallows-base"></div>
+
+                    <div id="head" class="body-part"></div>
+                    <div id="torso" class="body-part"></div>
+                    <div id="left-arm" class="body-part"></div>
+                    <div id="right-arm" class="body-part"></div>
+                    <div id="left-leg" class="body-part"></div>
+                    <div id="right-leg" class="body-part"></div>
+                </div>
+
+                <div class="controls">
+                    <div id="lives-display" class="stat-text"></div>
+                    <div id="word-display" class="runes"></div>
+                    <div class="input-group">
+                        <input type="text" id="guess-input" class="iron-input" maxlength="1">
+                        <button id="guess-button" class="royal-btn">guess</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="end-screen" class="ui-box" style="display: none;">
+            <h2 id="end-message"></h2>
+            <p id="reveal-word" class="medieval-text"></p>
+            <div class="btn-group">
+                <button id="restart-button" class="royal-btn">Try Again</button>
+                <button id="quit-button" class="stone-btn">Abandon Quest</button>
+            </div>
+        </div>
+
+        <div id="quit-screen" class="ui-box" style="display: none;">
+            <h2 class="medieval-text">Farewell.</h2>
+            <p>rest... for now.</p>
+        </div>
+    </div>
+
+</body>
+<script src="hangman.js"></script>
+
+</html>
