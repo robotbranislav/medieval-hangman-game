@@ -177,4 +177,48 @@ body {
     letter-spacing: 10px;
     margin: 20px 0;
     color: #4a0000;
+
+}
+@media screen and (max-width: 600px) {
+    .scroll-container {
+        padding: 20px;
+        border-width: 8px;
+        width: 95%;
+        margin: 10px auto;
+    }
+
+    .gothic-title {
+        font-size: 2rem;
+        margin-bottom: 15px;
+    }
+
+    .runes {
+        font-size: 1.5rem;
+        letter-spacing: 5px;
+    }
+
+    .gallows-area {
+        transform: scale(0.8);
+        margin: 0 auto;
+    }
+
+    .iron-input {
+        width: 80%;
+        font-size: 1rem;
+        margin-bottom: 10px;
+    }
+
+    .royal-btn,
+    .stone-btn {
+        padding: 12px 15px;
+        font-size: 0.9rem;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .input-group {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
 }
